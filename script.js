@@ -1,0 +1,1 @@
+console.log("Hello from script.js — your site is running!");const btn = document.getElementById('change');const greeting = document.getElementById('greeting');let clicks = 0;btn.addEventListener('click', () => {clicks++;greeting.textContent = `You clicked ${clicks} time${clicks===1 ? '' : 's'}.`;console.log('Button clicked', clicks);});
